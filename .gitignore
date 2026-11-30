@@ -1,0 +1,40 @@
+# Build artifacts
+build*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.o
+*.a
+*.so
+
+# Generated key material: never commit (contains the secret key)
+keys*/
+
+# Generated weight files (GBs; regenerate with tools/export_s128_weights.py)
+weights/
+weights_s128/
+weights_*/
+
+# Model checkpoints and encrypted intermediates
+*.pth
+checkpoints/
+xai_out/
+
+# Logs and runtime output
+*.log
+*.out
+nohup*
+
+# Editor / OS / Python junk
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+__pycache__/
+.ipynb_checkpoints/
+
+
+# Local data links (tools/paths.py defaults)
+data/
